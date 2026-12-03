@@ -181,11 +181,6 @@ astronomy, astronomical instrumentation and data reduction.
 <p>
   <img src="https://img.shields.io/badge/MPI-00707B?style=flat-square" alt="MPI" />
   <img src="https://img.shields.io/badge/OpenMP-00707B?style=flat-square" alt="OpenMP" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
-  <img src="https://img.shields.io/badge/OpenACC-76B900?style=flat-square" alt="OpenACC" />
-  <img src="https://img.shields.io/badge/Slurm-4053D6?style=flat-square" alt="Slurm" />
-  <img src="https://img.shields.io/badge/HDF5-24292E?style=flat-square" alt="HDF5" />
-  <img src="https://img.shields.io/badge/NetCDF-00599C?style=flat-square" alt="NetCDF" />
 </p>
 
 - Distributed-memory parallel computing.
