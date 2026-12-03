@@ -278,8 +278,6 @@ high-performance scientific computing environments.
 | :--- | :--- | :--- |
 | **LEONARDO** | CINECA | Italy |
 | **VERA** | Sapienza University of Rome | Italy |
-| **CoolMUC-4** | Leibniz Supercomputing Centre (LRZ) | Germany |
-| **JSC Computing Systems** | Jülich Supercomputing Centre | Germany |
 
 ---
 
