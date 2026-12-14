@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <h1>Emanuele Anzellotti</h1>
+  <h1><a href="https://ashurawho.github.io/"><img src="assets/Anzellotti.gif" width="100%" alt="Emanuele Anzellotti — Astrophysicist and Research Fellow at INAF–IAPS. Visit my academic website." /></a></h1>
 
   <h3>
     Astrophysics · Planetary Science · Space Instrumentation · Scientific Computing
