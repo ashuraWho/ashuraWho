@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <h1><a href="https://ashurawho.github.io/"><img src="assets/Anzellotti.gif" width="100%" alt="Emanuele Anzellotti — Astrophysicist and Research Fellow at INAF–IAPS. Visit my academic website." /></a></h1>
@@ -28,124 +27,33 @@
 
 ---
 
-## About Me
+I am **Emanuele Anzellotti**, an astrophysicist at INAF–IAPS in Rome. I study how light from a small patch of a planetary surface reaches a spectrometer through a fibre. My work on the [LuMISS optical head](https://ashurawho.github.io/projects/lumiss/) combines optical modelling, laboratory measurements and instrument characterisation.
 
-I am an early-career astrophysicist and Research Fellow
-at the Italian National Institute for Astrophysics (INAF),
-based at the Institute for Space Astrophysics and
-Planetology (IAPS) in Rome, Italy.
+At Sapienza University of Rome I studied how dark-matter haloes assemble in cosmological simulations. A question I often return to in both fields is how much of a measured difference comes from the object itself, and how much comes from the method used to observe it.
 
-My research focuses on the development, modelling and
-experimental characterisation of scientific
-instrumentation for planetary exploration, with
-particular emphasis on optical systems, imaging
-spectroscopy and laboratory measurement techniques.
+## Scientific software
 
-I hold an MSc in Astronomy and Astrophysics and a BSc
-in Physics from Sapienza University of Rome. My academic
-research focused on computational cosmology, dark matter,
-high-redshift structure formation and the analysis of
-large-scale cosmological simulations.
+Each repository includes a worked example, numerical checks, figures and the code to reproduce them. The instrument models use illustrative parameters. The archive analyses identify their original data sources.
 
-My scientific background brings together experimental
-physics, computational astrophysics, numerical modelling,
-high-performance computing and scientific software
-development.
+| Project | Scientific question | Evidence |
+| :--- | :--- | :--- |
+| [Planetary spectroscopy](https://github.com/ashuraWho/planetary-spectroscopy) | How does the choice of continuum change the depth of a lunar absorption feature? | Apollo 15 spectra from RELAB and a synthetic calibration test |
+| [Fibre imaging and focus control](https://github.com/ashuraWho/planetary-optics) | How does an error in working distance broaden the image of a fibre? | Paraxial rays and a simulated positioning scan |
+| [Halo assembly at high redshift](https://github.com/ashuraWho/high-redshift-structure-formation) | How do halo counts change with the choice of finder? | AHF and Rockstar counts from my MSc thesis |
+| [Gravitational N-body dynamics](https://github.com/ashuraWho/nbody-dynamics) | Does the leapfrog integrator converge at second order? | Binary and three-body orbits, with C++ and OpenMP timings |
+| [Radiative transfer through dust](https://github.com/ashuraWho/dust-radiative-transfer) | How much light escapes a scattering medium? | A Monte Carlo slab experiment and a separate SKIRT performance study |
+| [Single-dish radio spectroscopy](https://github.com/ashuraWho/radio-astronomy) | How accurately can we recover a narrow emission line? | Simulated ON–OFF spectra with a known input line |
+| [Computational physics](https://github.com/ashuraWho/computational-physics) | How do numerical error, sampling and connectivity affect a physical prediction? | Three interactive experiments with analytical checks |
 
-I am particularly interested in the intersection of
-fundamental scientific research and technological
-innovation for space exploration, combining computational
-methods with experimental investigation and instrument
-development.
+## Research and teaching
 
-Alongside my research activities, I am involved in physics
-education, astronomy outreach and public science
-communication.
+- **MSc in Astronomy and Astrophysics, Sapienza, 2025** · [Identifying and Assembling Structures in the High-Redshift Universe](https://ashurawho.github.io/projects/high-redshift-structure/). I compared halo catalogues and investigated the assembly of galaxies during the epoch of reionisation.
+- **BSc in Physics, Sapienza, 2023** · [Large-Scale Distribution of Dark Matter: The Cosmic Web](https://ashurawho.github.io/projects/cosmic-web/). I studied hierarchical growth in the context of Millennium-II and the Press–Schechter formalism.
+- **Observational astrophysics** · [Radio astronomy at Sapienza and Effelsberg](https://ashurawho.github.io/projects/radio-astronomy/), including single-dish spectroscopy and interferometric image analysis.
+- **Education and outreach** · I give planetarium presentations and use numerical experiments to explore physics with different audiences. [Teaching and outreach](https://ashurawho.github.io/teaching/).
 
----
-
-## Research Interests
-
-| Research area | Scientific interests |
-| :--- | :--- |
-| **Space Instrumentation** | Scientific instruments, optical architectures, instrument modelling and experimental verification |
-| **Optics & Spectroscopy** | Imaging spectroscopy, fibre optics, VNIR/SWIR spectroscopy, FT-IR and optical characterisation |
-| **Planetary Science** | Planetary surfaces, mineralogical spectroscopy, planetary analogues and environmental simulation |
-| **Computational Astrophysics** | Cosmology, dark matter, halo assembly, high-redshift structure formation and the cosmic web |
-| **Scientific Computing** | Numerical methods, physical modelling, scientific software and reproducible research workflows |
-| **High-Performance Computing** | Parallel programming, GPU acceleration and large-scale scientific data processing |
-| **Robotics & Automation** | Scientific instrument control, robotic positioning, laboratory automation and digital twins |
-| **Artificial Intelligence** | Machine learning, scientific data analysis and autonomous systems |
-| **Space Technology** | Spacecraft computing, embedded systems and emerging technologies for space applications |
-
----
-
-## Scientific & Research Experience
-
-### Space Instrumentation and Experimental Planetary Science
-
-**INAF – Institute for Space Astrophysics and Planetology**
-
-Research and development activities supporting scientific
-instrumentation for future planetary exploration missions.
-
-Areas of experience include:
-
-- Optical system design, modelling and trade-off analysis.
-- Ray-tracing simulations and optical characterisation.
-- Visible, near-infrared and short-wave infrared spectroscopy.
-- Fibre-coupled optical systems and imaging spectroscopy.
-- Preliminary optical breadboarding and laboratory testing.
-- Reflectance spectroscopy of planetary analogue materials.
-- Fibre-coupled Fourier-transform infrared spectroscopy.
-- Spectroscopic calibration and reference measurements.
-- Scientific data acquisition, processing and visualisation.
-- Experimental repeatability and uncertainty assessment.
-- High-vacuum and cryogenic laboratory environments.
-- Mechanical modelling and instrument accommodation.
-- Robotic positioning and laboratory automation.
-- Scientific and technical documentation.
-
-### Computational Astrophysics and Cosmology
-
-**Sapienza University of Rome**
-
-Research experience in the formation, assembly and
-evolution of cosmic structures through the analysis
-of cosmological numerical simulations.
-
-Areas of experience include:
-
-- Cosmological N-body and hydrodynamical simulations.
-- Smoothed Particle Hydrodynamics (SPH).
-- Dark matter halo identification and characterisation.
-- Halo catalogue cross-matching and statistical analysis.
-- Merger tree reconstruction and halo assembly histories.
-- High-redshift galaxy and structure formation.
-- Population III star formation.
-- Cosmic web and large-scale structure analysis.
-- Monte Carlo radiative-transfer simulations.
-- Numerical integration and computational modelling.
-- Large-scale scientific data processing.
-
-### Astronomical Observations and Data Analysis
-
-Academic and laboratory experience in observational
-astronomy, astronomical instrumentation and data reduction.
-
-- Optical and radio astronomical observations.
-- Observational activities at the Effelsberg 100-m
-  Radio Telescope.
-- Radio interferometry and interferometric data analysis.
-- VLA and VLBA astronomical datasets.
-- CCD imaging and detector calibration.
-- Multiband astronomical photometry.
-- Optical spectroscopy and wavelength calibration.
-- Astronomical image processing and visualisation.
-
----
-
-## Technical Expertise
+<details>
+<summary><strong>Scientific computing, instrumentation and research tools</strong></summary>
 
 ### Programming Languages
 
@@ -279,106 +187,6 @@ high-performance scientific computing environments.
 | **LEONARDO** | CINECA | Italy |
 | **VERA** | Sapienza University of Rome | Italy |
 
----
+</details>
 
-## Education
-
-### MSc in Astronomy and Astrophysics
-
-**Sapienza University of Rome, Italy**
-
-2024 – 2025
-
-**Thesis:** *Identifying and Assembling Structures in
-the High-Redshift Universe*
-
-Research focused on high-redshift structure formation,
-cosmological hydrodynamical simulations, dark matter
-halo identification, halo assembly histories and
-Population III star formation.
-
-### BSc in Physics — Astrophysics Curriculum
-
-**Sapienza University of Rome, Italy**
-
-2020 – 2023
-
-**Thesis:** *Large-Scale Distribution of Dark Matter:
-The Cosmic Web*
-
-Research focused on hierarchical structure formation,
-the spatial distribution of dark matter and the
-statistical properties of cosmological structures.
-
----
-
-## Interdisciplinary Training
-
-My academic and professional training extends across
-several complementary scientific and technological fields.
-
-- Optical and scientific instrumentation.
-- Laboratory metrology and calibration.
-- Planetary science and astrobiology.
-- High-performance and GPU-accelerated computing.
-- Advanced numerical methods and scientific visualisation.
-- Machine learning and artificial intelligence.
-- Earth observation and remote sensing.
-- Cybersecurity and scientific data protection.
-
----
-
-## Education and Public Engagement
-
-Alongside my scientific research, I am actively involved
-in physics education and public science communication.
-
-My activities include astronomy and planetary science
-outreach, planetarium presentations, observational
-activities and STEM education.
-
-I aim to promote scientific literacy, critical thinking
-and an understanding of the scientific method by making
-complex scientific concepts accessible to audiences
-with different levels of prior knowledge.
-
----
-
-## Research Philosophy
-
-My approach to research is grounded in the integration of
-physical understanding, computational methods and
-experimental validation.
-
-I am particularly interested in developing scientifically
-rigorous and reproducible solutions to complex problems,
-from the modelling of astrophysical systems to the
-development of instrumentation for planetary exploration.
-
-I value interdisciplinary collaboration, open science,
-technical transparency and the responsible development
-of scientific technologies.
-
----
-
-## Connect with Me
-
-- **Personal website:** [ashurawho.github.io](https://ashurawho.github.io/)
-- **LinkedIn:** [Emanuele Anzellotti](https://www.linkedin.com/in/emanueleanzellotti)
-- **ORCID:** [0009-0001-3976-3801](https://orcid.org/0009-0001-3976-3801)
-- **GitHub:** [@ashuraWho](https://github.com/ashuraWho)
-
----
-
-<div align="center">
-
-  <strong>Astrophysics · Instrumentation · Computation · Exploration</strong>
-
-  <br><br>
-
-  <i>
-    Bridging fundamental science, computational methods
-    and technological innovation for space exploration.
-  </i>
-
-</div>
+[Research projects](https://ashurawho.github.io/projects/) · [Academic outputs](https://ashurawho.github.io/publications/) · [Curriculum vitae](https://ashurawho.github.io/cv/) · [Contact](https://ashurawho.github.io/contact/)
